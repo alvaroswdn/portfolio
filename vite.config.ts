@@ -22,7 +22,7 @@ export default defineConfig({
 			output: { bundleStrategy: 'inline' },
 			csp: {
 				directives: {
-					'default-src': ['none'],
+					'default-src': ['self'],
 					'img-src': ['self', 'data:'],
 					'style-src': ['self', 'unsafe-inline'],
 					'script-src': ['self', 'https://static.cloudflareinsights.com', 'unsafe-inline'],
